@@ -33,6 +33,14 @@
     box-sizing: border-box;
   }
 
+  /* Custom Selection Highlight */
+  ::selection {
+    @apply bg-amber-500 text-charcoal-900;
+  }
+  ::-moz-selection {
+    @apply bg-amber-500 text-charcoal-900;
+  }
+
   /* Scrollbar */
   ::-webkit-scrollbar {
     width: 6px;
