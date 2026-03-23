@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
+import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 
 export const metadata: Metadata = {
   title: "Mauli Electrical Sales | USA Air Compressors Distributor — Pune, India",
@@ -32,6 +33,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <WhatsAppButton />
+        <StickyMobileCTA />
       </body>
     </html>
   );

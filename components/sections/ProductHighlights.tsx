@@ -6,13 +6,14 @@ const products = [
     id: "screw",
     icon: Gauge,
     category: "Screw Compressors",
-    badge: "Most Popular",
+    badge: "Best for 24/7 Plants",
     badgeColor: "bg-amber-100 text-amber-700",
-    headline: "Continuous-duty performance for 24/7 production",
+    headline: "Continuous-duty performance built for shift-round operations",
+    priceSignal: "From ₹3.5L onwards",
     benefits: [
-      "Low noise & vibration",
-      "Energy-efficient operation",
-      "Minimal maintenance",
+      "Low noise & vibration under load",
+      "Up to 35% energy saving with VSD",
+      "Service intervals up to 4,000 hrs",
     ],
     specs: "7.5 kW – 160 kW",
     models: ["USA7.5FS", "USA11FS", "USA15FS", "USA22FS"],
@@ -22,13 +23,14 @@ const products = [
     id: "piston",
     icon: Wrench,
     category: "Piston Compressors",
-    badge: "Cost-Effective",
+    badge: "Workshop & Light Industry",
     badgeColor: "bg-steel-100 text-steel-600",
-    headline: "Reliable compressed air for intermittent demand",
+    headline: "Reliable compressed air for intermittent demand applications",
+    priceSignal: "From ₹85K onwards",
     benefits: [
       "Low capital investment",
-      "Simple maintenance",
-      "Wide pressure range",
+      "Simple in-house maintenance",
+      "Handles wide pressure range",
     ],
     specs: "1 kW – 30 kW",
     models: ["USA2P", "USA5P", "USA7.5P", "USA10P"],
@@ -38,13 +40,14 @@ const products = [
     id: "oilfree",
     icon: Droplets,
     category: "Oil-Free Compressors",
-    badge: "ISO Class 0",
+    badge: "ISO Class 0 Certified",
     badgeColor: "bg-green-100 text-green-700",
-    headline: "Uncontaminated air for critical processes",
+    headline: "Zero contamination risk for pharma, food, and critical processes",
+    priceSignal: "From ₹5.5L onwards",
     benefits: [
-      "Zero oil carry-over",
-      "Food / pharma grade",
-      "ISO 8573-1 Class 0",
+      "ISO 8573-1 Class 0 certified",
+      "GMP & FSSAI compatible",
+      "No downstream oil filters needed",
     ],
     specs: "11 kW – 90 kW",
     models: ["USA11OF", "USA18OF", "USA22OF", "USA37OF"],
@@ -54,13 +57,14 @@ const products = [
     id: "dryers",
     icon: Wind,
     category: "Air Dryers",
-    badge: "Essential",
-    badgeColor: "bg-surface-200 text-ink-500",
-    headline: "Eliminate moisture from your air system",
+    badge: "System Essential",
+    badgeColor: "bg-surface-200 text-ink-600",
+    headline: "Remove moisture that corrodes equipment and contaminates product",
+    priceSignal: "From ₹45K onwards",
     benefits: [
       "Refrigerant & desiccant types",
-      "Prevents corrosion & failure",
-      "Matched to all compressor sizes",
+      "Dewpoint down to -40°C",
+      "Matched to your compressor FAD",
     ],
     specs: "Dewpoint -40°C",
     models: ["USA-RD10", "USA-RD25", "USA-RD50", "USA-AD50"],
@@ -120,6 +124,11 @@ export default function ProductHighlights() {
                   ))}
                 </ul>
 
+                {/* Price signal */}
+                <div className="text-xs font-semibold text-ink-500 font-body mb-4">
+                  {product.priceSignal}
+                </div>
+
                 {/* Model chips */}
                 <div className="flex flex-wrap gap-1.5 mb-5">
                   {product.models.map((m) => (
@@ -132,19 +141,19 @@ export default function ProductHighlights() {
                   ))}
                 </div>
 
-                <div className="mt-auto pt-4 border-t border-surface-200 flex items-center justify-between">
+                <div className="mt-auto pt-4 border-t border-surface-200 flex flex-col gap-2.5">
                   <Link
-                    href={product.href}
-                    className="text-sm font-medium text-amber-600 hover:text-amber-700 flex items-center gap-1 font-body group-hover:gap-2 transition-all"
+                    href="/contact"
+                    className="btn-primary justify-center text-sm py-2.5"
                   >
-                    View Models & Specs
+                    Get a Quote
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link
-                    href="/contact"
-                    className="text-xs font-medium text-ink-400 hover:text-ink-700 font-body underline-offset-2 hover:underline"
+                    href={product.href}
+                    className="text-center text-xs font-medium text-ink-400 hover:text-ink-700 font-body underline-offset-2 hover:underline transition-colors"
                   >
-                    Get Quote
+                    View full spec sheet →
                   </Link>
                 </div>
               </div>

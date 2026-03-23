@@ -6,7 +6,6 @@ import { Menu, X, Phone, ChevronDown } from "lucide-react";
 
 const navLinks = [
   { label: "Products", href: "/products" },
-  { label: "Applications", href: "/applications" },
   { label: "Industries", href: "/industries" },
   { label: "About", href: "/about" },
   { label: "Service & Support", href: "/service" },
@@ -81,7 +80,7 @@ export default function Navbar() {
               <span>+91 97628 03964</span>
             </a>
             <Link href="/contact" className="btn-primary text-sm py-2 px-5">
-              Free Assessment
+              Get a Quote
             </Link>
           </div>
 
@@ -125,7 +124,7 @@ export default function Navbar() {
                 onClick={() => setOpen(false)}
                 className="btn-primary justify-center"
               >
-                Free Site Assessment
+                Get a Quote
               </Link>
             </div>
           </div>

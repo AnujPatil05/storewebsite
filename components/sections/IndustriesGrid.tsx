@@ -1,54 +1,70 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Settings, Pill, Layers, UtensilsCrossed, Wrench, FlaskConical, HardHat, Package } from "lucide-react";
 
 const industries = [
   {
     name: "Automotive",
-    use: "Assembly, painting, pneumatic tools",
+    use: "Assembly lines, painting booths, pneumatic tooling",
     compressor: "Screw",
-    icon: "🔩",
+    icon: Settings,
+    count: "120+ installations",
+    href: "/industries",
   },
   {
     name: "Pharmaceuticals",
-    use: "Tablet press, packaging, cleanrooms",
+    use: "Tablet pressing, packaging, cleanroom pressurization",
     compressor: "Oil-Free",
-    icon: "💊",
+    icon: Pill,
+    count: "80+ installations",
+    href: "/industries",
   },
   {
     name: "Textiles",
-    use: "Jet looms, spinning, finishing",
+    use: "Jet looms, yarn texturizing, finishing processes",
     compressor: "Screw",
-    icon: "🧵",
+    icon: Layers,
+    count: "95+ installations",
+    href: "/industries",
   },
   {
     name: "Food & Beverage",
-    use: "Processing, packaging, conveying",
+    use: "Product conveyance, packaging, bottle blowing",
     compressor: "Oil-Free",
-    icon: "🥤",
+    icon: UtensilsCrossed,
+    count: "60+ installations",
+    href: "/industries",
   },
   {
     name: "Engineering Workshops",
-    use: "Machining, grinding, general purpose",
+    use: "Machining, grinding, general-purpose tools",
     compressor: "Piston",
-    icon: "⚙️",
+    icon: Wrench,
+    count: "110+ installations",
+    href: "/industries",
   },
   {
     name: "Chemical Processing",
-    use: "Instrumentation, reactor air, transfer",
+    use: "Instrument air, reactor control, agitation",
     compressor: "Oil-Free",
-    icon: "🧪",
+    icon: FlaskConical,
+    count: "40+ installations",
+    href: "/industries",
   },
   {
     name: "Construction",
     use: "Drilling, demolition, concrete work",
     compressor: "Piston",
-    icon: "🏗️",
+    icon: HardHat,
+    count: "35+ installations",
+    href: "/industries",
   },
   {
     name: "Printing & Packaging",
-    use: "Die-cutting, air knives, labeling",
+    use: "Die-cutting, air knives, labeling systems",
     compressor: "Screw",
-    icon: "📦",
+    icon: Package,
+    count: "45+ installations",
+    href: "/industries",
   },
 ];
 
@@ -67,7 +83,7 @@ export default function IndustriesGrid() {
           <div>
             <div className="section-label mb-3">Industries Served</div>
             <h2 className="font-display text-display-md text-ink-800">
-              Compressed Air Solutions Across Sectors
+              Compressed Air Across Maharashtra&apos;s Industrial Sectors
             </h2>
           </div>
           <Link
@@ -81,23 +97,32 @@ export default function IndustriesGrid() {
 
         {/* Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          {industries.map((ind, i) => (
-            <div
-              key={i}
-              className="card p-5 hover:border-amber-200 transition-all duration-300 group cursor-default"
-            >
-              <div className="text-2xl mb-3">{ind.icon}</div>
-              <h3 className="font-body font-semibold text-ink-800 text-sm mb-1">
-                {ind.name}
-              </h3>
-              <p className="text-ink-400 text-xs font-body leading-relaxed mb-3">
-                {ind.use}
-              </p>
-              <span className={`text-[10px] ${badgeMap[ind.compressor]}`}>
-                {ind.compressor} Compressor
-              </span>
-            </div>
-          ))}
+          {industries.map((ind, i) => {
+            const Icon = ind.icon;
+            return (
+              <Link
+                key={i}
+                href={ind.href}
+                className="card p-5 hover:border-amber-200 transition-all duration-300 group block"
+              >
+                <div className="w-9 h-9 bg-charcoal-800 rounded-sm flex items-center justify-center mb-3">
+                  <Icon className="w-4 h-4 text-amber-500" />
+                </div>
+                <h3 className="font-body font-semibold text-ink-800 text-sm mb-1 group-hover:text-amber-700 transition-colors">
+                  {ind.name}
+                </h3>
+                <p className="text-ink-400 text-xs font-body leading-relaxed mb-3">
+                  {ind.use}
+                </p>
+                <div className="flex items-center justify-between mt-auto">
+                  <span className={`text-[10px] ${badgeMap[ind.compressor]}`}>
+                    {ind.compressor}
+                  </span>
+                  <span className="text-[10px] text-ink-300 font-body">{ind.count}</span>
+                </div>
+              </Link>
+            );
+          })}
         </div>
       </div>
     </section>
