@@ -3,7 +3,7 @@ import { CheckCircle2, Clock, Wrench, Package, Phone, ArrowRight } from "lucide-
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Service & Support | Mauli Electrical Sales",
+  title: "Service & Support | VRP Equipments Private Limited",
   description:
     "24-hour service response, AMC plans, spare parts supply, and preventive maintenance for USA Air Compressors in Pune, Maharashtra.",
 };

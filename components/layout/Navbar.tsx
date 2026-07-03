@@ -35,7 +35,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-8 h-8 bg-amber-600 flex items-center justify-center rounded-sm flex-shrink-0">
-              <span className="text-charcoal-900 font-bold text-sm font-body">ME</span>
+              <span className="text-charcoal-900 font-bold text-sm font-body">VR</span>
             </div>
             <div className="leading-none">
               <div
@@ -43,7 +43,7 @@ export default function Navbar() {
                   scrolled ? "text-ink-800" : "text-white"
                 }`}
               >
-                Mauli Electrical
+                VRP EQUIPMENTS
               </div>
               <div className="text-amber-600 text-[10px] font-semibold uppercase tracking-wider font-body">
                 USA Air Compressors

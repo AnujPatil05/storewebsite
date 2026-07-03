@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Applications | Mauli Electrical Sales — Air Compressor Solutions by Industry",
+  title: "Applications | VRP Equipments Private Limited — Air Compressor Solutions by Industry",
   description:
     "Find the right air compressor for your industry. Application mapping for pharma, automotive, textiles, food processing, and more.",
 };

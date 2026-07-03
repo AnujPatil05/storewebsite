@@ -6,7 +6,7 @@ import WhatsAppButton from "@/components/ui/WhatsAppButton";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
 
 export const metadata: Metadata = {
-  title: "Mauli Electrical Sales | USA Air Compressors Distributor — Pune, India",
+  title: "VRP Equipments Private Limited | USA Air Compressors Distributor — Pune, India",
   description:
     "Authorized distributors of USA Air Compressors in Pune. Screw, piston, and oil-free compressors for industrial applications. Trusted by factories across Maharashtra.",
   keywords:

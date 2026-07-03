@@ -38,7 +38,7 @@ export default function TechnicalAdvantages() {
         {/* Header */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-end mb-14">
           <div>
-            <div className="section-label mb-3">Why Mauli Electrical</div>
+            <div className="section-label mb-3">Why VRP Equipments</div>
             <h2 className="font-display text-display-md text-ink-800">
               Technical Capability Backed by Local Accountability
             </h2>

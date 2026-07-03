@@ -4,7 +4,6 @@ import { Phone, Mail, MapPin, ArrowRight } from "lucide-react";
 const productLinks = [
   { label: "Screw Compressors", href: "/products#screw" },
   { label: "Piston Compressors", href: "/products#piston" },
-  { label: "Oil-Free Compressors", href: "/products#oil-free" },
   { label: "Air Dryers", href: "/products#dryers" },
 ];
 
@@ -26,10 +25,10 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-5">
               <div className="w-8 h-8 bg-amber-600 flex items-center justify-center rounded-sm">
-                <span className="text-charcoal-900 font-bold text-sm font-body">ME</span>
+                <span className="text-charcoal-900 font-bold text-sm font-body">VR</span>
               </div>
               <div>
-                <div className="font-bold text-sm text-white font-body">Mauli Electrical Sales</div>
+                <div className="font-bold text-sm text-white font-body">VRP EQUIPMENTS PRIVATE LIMITED</div>
                 <div className="text-amber-600 text-[10px] font-semibold uppercase tracking-wider font-body">
                   USA Air Compressors
                 </div>
@@ -47,11 +46,11 @@ export default function Footer() {
                 +91 97628 03964
               </a>
               <a
-                href="mailto:info@maulielectrical.com"
+                href="mailto:vrpequipmentspvtltd@gmail.com"
                 className="flex items-start gap-2.5 text-white/70 hover:text-amber-400 transition-colors"
               >
                 <Mail className="w-4 h-4 flex-shrink-0 mt-0.5 text-amber-600" />
-                info@maulielectrical.com
+                vrpequipmentspvtltd@gmail.com
               </a>
               <div className="flex items-start gap-2.5 text-white/60">
                 <MapPin className="w-4 h-4 flex-shrink-0 mt-0.5 text-amber-600" />
@@ -114,7 +113,7 @@ export default function Footer() {
       <div className="border-t border-charcoal-700">
         <div className="container-xl px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-white/40 text-xs font-body">
-            © {new Date().getFullYear()} Mauli Electrical Sales. All rights reserved.
+            © {new Date().getFullYear()} VRP Equipments Private Limited. All rights reserved.
           </p>
           <div className="flex items-center gap-4 text-xs text-white/40 font-body">
             <span>Authorized Distributor — USA Air Compressors</span>

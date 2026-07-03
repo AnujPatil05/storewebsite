@@ -3,7 +3,7 @@ import { Quote } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "We had three compressor breakdowns in one year before switching to Mauli Electrical. Since commissioning the USA22FS, our line has not stopped once due to air supply. Their engineer was on-site within 6 hours of our first service call.",
+      "We had three compressor breakdowns in one year before switching to VRP Equipments. Since commissioning the USA22FS, our line has not stopped once due to air supply. Their engineer was on-site within 6 hours of our first service call.",
     name: "Rajesh Kulkarni",
     designation: "Plant Manager",
     company: "Precision Auto Components, Chakan",
@@ -11,7 +11,7 @@ const testimonials = [
   },
   {
     quote:
-      "Our pharma lines require zero oil contamination — non-negotiable. Mauli's team understood this without a lengthy explanation. They specified the right oil-free system, handled the installation, and now manage the AMC. No surprises in 18 months.",
+      "Our pharma lines require zero oil contamination — non-negotiable. VRP's team understood this without a lengthy explanation. They specified the right oil-free system, handled the installation, and now manage the AMC. No surprises in 18 months.",
     name: "Priya Deshmukh",
     designation: "Production Head",
     company: "LifeChem Formulations, Hinjewadi",

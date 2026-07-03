@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { ArrowRight, Gauge, Wrench, Droplets, Wind } from "lucide-react";
+import { ArrowRight, Gauge, Wrench, Wind } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Products | Mauli Electrical Sales — USA Air Compressors",
+  title: "Products | VRP Equipments Private Limited — USA Air Compressors",
   description:
-    "Screw compressors, piston compressors, oil-free compressors, and air dryers from USA Air Compressors. Available in Pune, Maharashtra.",
+    "Screw compressors, piston compressors, and air dryers from USA Air Compressors. Available in Pune, Maharashtra.",
 };
 
 const categories = [
@@ -37,21 +37,6 @@ const categories = [
       { model: "USA7.5P", power: "7.5 kW", capacity: "850 LPM", pressure: "10 bar" },
       { model: "USA10P", power: "10 kW", capacity: "1150 LPM", pressure: "10 bar" },
       { model: "USA15P", power: "15 kW", capacity: "1650 LPM", pressure: "10 bar" },
-    ],
-  },
-  {
-    id: "oil-free",
-    icon: Droplets,
-    name: "Oil-Free Compressors",
-    desc: "ISO Class 0 certified oil-free air compressors. Zero contamination risk — critical for pharma, food, and semiconductor applications.",
-    useCase: "Ideal for: Pharmaceuticals, food processing, electronics, hospitals",
-    models: [
-      { model: "USA11OF", power: "11 kW", capacity: "1200 LPM", pressure: "8 bar" },
-      { model: "USA15OF", power: "15 kW", capacity: "1700 LPM", pressure: "8 bar" },
-      { model: "USA18OF", power: "18.5 kW", capacity: "2200 LPM", pressure: "8 bar" },
-      { model: "USA22OF", power: "22 kW", capacity: "2700 LPM", pressure: "8 bar" },
-      { model: "USA37OF", power: "37 kW", capacity: "4800 LPM", pressure: "8 bar" },
-      { model: "USA55OF", power: "55 kW", capacity: "7200 LPM", pressure: "8 bar" },
     ],
   },
   {

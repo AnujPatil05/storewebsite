@@ -199,8 +199,8 @@ export default function ContactPage() {
                     {
                       icon: Mail,
                       label: "Email",
-                      value: "info@maulielectrical.com",
-                      href: "mailto:info@maulielectrical.com",
+                      value: "vrpequipmentspvtltd@gmail.com",
+                      href: "mailto:vrpequipmentspvtltd@gmail.com",
                     },
                     {
                       icon: MapPin,

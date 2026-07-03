@@ -53,10 +53,10 @@ export default function ContactCTA() {
                 <div>
                   <div className="text-white font-semibold font-body text-sm mb-0.5">Email Us</div>
                   <a
-                    href="mailto:info@maulielectrical.com"
+                    href="mailto:vrpequipmentspvtltd@gmail.com"
                     className="text-amber-400 text-sm font-body hover:text-amber-300 transition-colors"
                   >
-                    info@maulielectrical.com
+                    vrpequipmentspvtltd@gmail.com
                   </a>
                 </div>
               </div>

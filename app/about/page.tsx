@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Mauli Electrical Sales — Authorized USA Air Compressors Distributor",
+  title: "About Us | VRP Equipments Private Limited — Authorized USA Air Compressors Distributor",
   description:
-    "Mauli Electrical Sales is Pune's authorized distributor of USA Air Compressors. Over 15 years of compressed air expertise for Maharashtra's industrial sector.",
+    "VRP Equipments Private Limited is Pune's authorized distributor of USA Air Compressors. Over 15 years of compressed air expertise for Maharashtra's industrial sector.",
 };
 
 const milestones = [
@@ -47,7 +47,7 @@ export default function AboutPage() {
               15+ Years of Industrial Air Expertise in Maharashtra
             </h1>
             <p className="text-white/65 font-body text-lg leading-relaxed">
-              Mauli Electrical Sales was founded in Pune in 2009. We became an authorized distributor of USA Air Compressors in 2012, and since then have built, commissioned, and maintained compressed air systems for some of Maharashtra&apos;s leading manufacturers.
+              VRP Equipments Private Limited was founded in Pune in 2009. We became an authorized distributor of USA Air Compressors in 2012, and since then have built, commissioned, and maintained compressed air systems for some of Maharashtra&apos;s leading manufacturers.
             </p>
           </div>
         </div>
@@ -84,7 +84,7 @@ export default function AboutPage() {
               </h2>
               <div className="space-y-4 text-ink-500 font-body leading-relaxed">
                 <p>
-                  Mauli Electrical Sales started as a general industrial electrical equipment distributor. Our founder recognized early on that compressed air — while essential — was chronically misapplied: oversized compressors running at 50% load, undersized systems bottlenecking production, and wrong compressor types causing product contamination.
+                  VRP Equipments Private Limited started as a general industrial electrical equipment distributor. Our founder recognized early on that compressed air — while essential — was chronically misapplied: oversized compressors running at 50% load, undersized systems bottlenecking production, and wrong compressor types causing product contamination.
                 </p>
                 <p>
                   That insight drove us to specialize. Today, we don&apos;t just distribute compressors. We conduct site audits, measure actual demand, analyze load profiles, and specify the right system for each application.

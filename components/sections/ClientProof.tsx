@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { TrendingDown, Clock, IndianRupee, ArrowRight } from "lucide-react";
+import { TrendingDown, Clock, BarChart3, ArrowRight } from "lucide-react";
 
 const results = [
   {
@@ -17,17 +17,17 @@ const results = [
     metric: "0",
     metricLabel: "Unplanned breakdowns in 14 months",
     context:
-      "A pharmaceutical production facility in Hinjewadi moved to an oil-free compressor system with a preventive AMC plan. Zero unplanned downtime events across a 14-month period.",
+      "A pharmaceutical production facility in Hinjewadi moved to a screw compressor system with a preventive AMC plan. Zero unplanned downtime events across a 14-month period.",
     client: "Pharmaceutical Manufacturer",
     location: "Hinjewadi, Pune",
-    compressor: "USA18OF + Desiccant Dryer",
+    compressor: "USA18FS + Desiccant Dryer",
   },
   {
-    icon: IndianRupee,
-    metric: "₹4.2L",
-    metricLabel: "Saved annually on compressed air costs",
+    icon: BarChart3,
+    metric: "35%",
+    metricLabel: "Drop in compressed air energy consumption",
     context:
-      "A textile mill in Ichalkaranji was running an oversized compressor at 40% load. Right-sizing with an energy audit and a new system recovered ₹4.2 lakhs per year in electricity alone.",
+      "A textile mill in Ichalkaranji was running an oversized compressor at 40% load. Right-sizing with an energy audit and a new VSD screw system delivered 35% reduction in compressed air energy use.",
     client: "Textile Mill",
     location: "Ichalkaranji, Maharashtra",
     compressor: "USA15FS + Refrigerant Dryer",

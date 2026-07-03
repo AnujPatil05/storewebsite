@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Industries Served | Mauli Electrical Sales",
+  title: "Industries Served | VRP Equipments Private Limited",
   description:
     "Air compressor solutions for automotive, pharma, textiles, food & beverage, chemical, and construction industries in Pune, Maharashtra.",
 };
